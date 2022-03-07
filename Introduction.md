@@ -24,7 +24,7 @@ Redis-based components for Scrapy.
 
     For example:
     ```json
-        {"url": "https://exaple.com", "meta": {'job-id':'123xsd', 'start-date':'dd/mm/yy'}, "url_cookie_key":"fertxsas" }
+        {"url": "https://exaple.com", "meta": {"job-id":"123xsd", "start-date":"dd/mm/yy"}, "url_cookie_key":"fertxsas" }
     ```
 
     this data can be accessed in `scrapy spider` through response.
