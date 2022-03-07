@@ -1,7 +1,6 @@
 Redis-based components for Scrapy.
 
 * Free software: MIT license
-* Documentation: https://scrapy-redis.readthedocs.org.
 * Python versions: 2.7, 3.4+
 
 ## Features
