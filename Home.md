@@ -4,8 +4,8 @@
 
 Before dive in our `Basic Concept`, please clone our GitHub repo first.
 
-```bash
-$git clone https://github.com/rmax/scrapy-redis.git
+```shell=sh
+$ git clone https://github.com/rmax/scrapy-redis.git
 ```
 
 ## Downloads
