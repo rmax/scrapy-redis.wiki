@@ -12,6 +12,12 @@
 
 ### [Running a example project](https://github.com/rmax/scrapy-redis/wiki/Running-the-example-project)
 
+## Contribution
+
+### [Types of Contributions](https://github.com/rmax/scrapy-redis/wiki/Types-of-Contributions)
+
+### [Getting Start](https://github.com/rmax/scrapy-redis/wiki/Get-Started)
+
 ## History
 
 ### [History](https://github.com/rmax/scrapy-redis/wiki/History)
