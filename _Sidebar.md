@@ -16,7 +16,7 @@
 
 ### [Types of Contributions](https://github.com/rmax/scrapy-redis/wiki/Types-of-Contributions)
 
-### [Getting Started](https://github.com/rmax/scrapy-redis/wiki/Get-Started)
+### [Getting Started](hhttps://github.com/rmax/scrapy-redis/wiki/Getting-Started)
 
 ## History
 
