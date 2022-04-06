@@ -26,7 +26,7 @@ Ready to contribute? Here's how to set up scrapy-redis for local development.
   git checkout -b name-of-your-bugfix-or-feature
   ```
 
-Now you can make your changes locally.
+**Now you can make your changes locally.**
 
 ## Setup testing environment
 
