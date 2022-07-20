@@ -33,9 +33,7 @@ Ready to contribute? Here's how to set up scrapy-redis for local development.
 1. When you're done making changes, check that your changes pass flake8 and the tests, including testing other Python versions with tox:
 
   ```bash
-  pip install -r requirements-tests.txt
-  flake8 src/ tests/
-  python -m pytest --ignore=setup.py
+  pip install -U tox
   tox
   ```
 
