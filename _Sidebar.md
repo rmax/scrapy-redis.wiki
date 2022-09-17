@@ -21,3 +21,7 @@
 ## History
 
 ### [History](https://github.com/rmax/scrapy-redis/wiki/History)
+
+## Examples
+
+### Persist data on database or local file
