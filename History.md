@@ -5,7 +5,7 @@
 * Update support for json data
 * Refactor max idle time 
 * Add support for python3.7~python3.10
-* Deprecate python2.x suppor
+* Deprecate python2.x support
 
 ## 0.7.2 (2021-12-27)
 
