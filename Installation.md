@@ -1,3 +1,21 @@
+## Requirements installation
+
+First, install `Scrapy` and `redis-py`.
+
+```bash
+$ pip install scrapy>=2.0 redis>=4.0
+```
+
+Second, setup redis server and enable port 6379 for redis server.
+
+```bash
+$ curl -fsSL https://packages.redis.io/gpg | sudo gpg --dearmor -o /usr/share/keyrings/redis-archive-keyring.gpg
+$ echo "deb [signed-by=/usr/share/keyrings/redis-archive-keyring.gpg] https://packages.redis.io/deb $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/redis.list
+$ sudo apt update && sudo apt install -y redis
+```
+
+Or setup redis server by the [official tutorial](https://redis.io/docs/getting-started/installation/install-redis-on-linux/).
+
 ## Stable release
 
 To install Scrapy-Redis, run this command in your terminal:
