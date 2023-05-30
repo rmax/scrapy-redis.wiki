@@ -3,7 +3,7 @@
 First, install `Scrapy` and `redis-py`.
 
 ```bash
-$ pip install scrapy>=2.0 redis>=4.0
+$ pip install scrapy>=2.6.0 redis>=4.2
 ```
 
 Second, setup redis server and enable port `6379` for redis server.
