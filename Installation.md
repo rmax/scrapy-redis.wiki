@@ -6,7 +6,7 @@ First, install `Scrapy` and `redis-py`.
 $ pip install scrapy>=2.0 redis>=4.0
 ```
 
-Second, setup redis server and enable port 6379 for redis server.
+Second, setup redis server and enable port `6379` for redis server.
 
 ```bash
 $ curl -fsSL https://packages.redis.io/gpg | sudo gpg --dearmor -o /usr/share/keyrings/redis-archive-keyring.gpg
