@@ -1,7 +1,7 @@
 Redis-based components for Scrapy.
 
 * Free software: MIT license
-* Python versions: 2.7, 3.4+
+* Python versions: 3.8+
 
 ## Features
 
@@ -36,7 +36,7 @@ This features cover the basic case of distributing the workload across multiple 
 
 ## Requirements
 
-* Python 2.7, 3.4 or 3.5
-* Redis >= 2.8
-* Scrapy >= 1.0
-* redis-py >= 2.10
+* Python 3.8, 3.9, 3.10, 3.11
+* Redis >=5.0
+* Scrapy >=2.6.0
+* redis-py >=4.2
