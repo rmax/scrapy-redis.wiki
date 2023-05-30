@@ -15,17 +15,17 @@ class MySpider(RedisSpider):
 
 Then:
 
-  1. run the spider:
+1. run the spider:
 
-    ```bash
-    scrapy runspider myspider.py
-    ```
+  ```bash
+  scrapy runspider myspider.py
+  ``` 
 
-  2. push urls to redis:
+2. push urls to redis:
 
-    ```bash
-    redis-cli lpush myspider:start_urls http://google.com
-    ```
+  ```bash
+  redis-cli lpush myspider:start_urls http://google.com
+  ```  
 
 ## Note
 
