@@ -26,6 +26,40 @@ Ready to contribute? Here's how to set up scrapy-redis for local development.
   git checkout -b name-of-your-bugfix-or-feature
   ```
 
+## Manage python version with `pyenv`
+
+1. Install dependencies
+
+  ```bash
+  sudo apt update && sudo install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm
+  ```
+
+2.  Download pyenv from git to local
+
+  ```bash
+  git clone https://github.com/pyenv/pyenv.git ~/.pyenv
+  ```
+
+3. Add `PYENV_ROOT` to path and initialized pyenv
+  ```bash
+  echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bashrc
+  echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bashrc
+  echo -e 'if command -v pyenv 1>/dev/null 2>&1; then\n eval "$(pyenv init -)"\nfi' >> ~/.bashrc
+  ```
+
+4. Re-activate shell
+
+  ```bash
+  exec "$SHELL"
+  ```
+
+5. Verify the installation
+
+  ```bash
+  pyenv versions
+  ```
+
+And you're ready to go!
 **Now you can make your changes locally.**
 
 ## Setup testing environment
@@ -37,19 +71,19 @@ Ready to contribute? Here's how to set up scrapy-redis for local development.
   tox
   ```
 
-6. Note that if the error of No module named scrapy_redis shows, please check the install scrapy-redis of your branch by:
+2. Note that if the error of No module named scrapy_redis shows, please check the install scrapy-redis of your branch by:
 
   ```bash
   pip install .
   ```
 
-7. Or change the import lines:
+3. Or change the import lines:
 
   ```bash
   from scrapy_redis import xxx # from this
   from src.scrapy_redis import xxx # to this
   ```
-8. Commit your changes and push your branch to GitHub:
+4. Commit your changes and push your branch to GitHub:
 
   ```bash
   git add .
@@ -57,4 +91,4 @@ Ready to contribute? Here's how to set up scrapy-redis for local development.
   git push origin name-of-your-bugfix-or-feature
   ```
 
-9. Submit a pull request through the GitHub website.
+5. Submit a pull request through the GitHub website.
