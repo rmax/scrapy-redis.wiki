@@ -12,11 +12,11 @@ Ready to contribute? Here's how to set up scrapy-redis for local development.
 3. Install your local copy into a virtualenv. Assuming you have virtualenvwrapper installed, this is how you set up your fork for local development:
 
   ```bash
-  pip install virtualenv==20.0.23
+  pip install virtualenv>=20.23 # tox require version >=20.23
   virtualenv --python=/usr/bin/python3 ~/scrapy_redis
   source ~/scrapy_redis/bin/activate
   cd scrapy-redis/
-  pip install -r requirements-install.txt
+  pip install -r requirements-tests.txt
   pip install .
   ```
 
