@@ -6,6 +6,8 @@
 
 ### [Usage](https://github.com/rmax/scrapy-redis/wiki/Usage)
 
+### [Example Usage](https://github.com/rmax/scrapy-redis/wiki/Example-Usage-(Basic-Recommendation))
+
 ## Basic Concept
 
 ### [Feeding a Spider from Redis](https://github.com/rmax/scrapy-redis/wiki/Feeding-a-Spider-from-Redis)
